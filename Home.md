@@ -19,6 +19,7 @@ Add a line `PermitRootLogin yes` to`/etc/ssh/sshd_config`.
 mkdir /root/hac && cd hac
 git clone git@github.com:phecda-lab-hac/hac-kernel.git
 git clone git@github.com:phecda-lab-hac/hac-qemu.git
+wget "http://download.cirros-cloud.net/0.6.2/cirros-0.6.2-x86_64-disk.img"
 
 apt update && apt-get install build-essential ninja-build zlib1g-dev libglib2.0-dev libpixman-1-dev
 cd /root/hac/hac-qemu
